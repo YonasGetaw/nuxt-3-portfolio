@@ -1,75 +1,97 @@
-# Nuxt Minimal Starter
+🌐 Modern Portfolio — Nuxt 3 + TailwindCSS
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Welcome to my personal Modern Portfolio built with Nuxt 3 and TailwindCSS — a high-performance, fully responsive, and aesthetically clean developer portfolio that showcases my skills, projects, and professional identity.
 
-## Setup
+🚀 Tech Stack
 
-Make sure to install dependencies:
+Nuxt 3 — Vue.js framework for hybrid, blazing-fast apps
 
-```bash
-# npm
+TailwindCSS — Utility-first CSS framework for modern UI
+
+
+🛠️ Setup & Installation
+
+Clone the repo:
+
+git clone https://github.com/YOUR-USERNAME/portfolio.git
+cd portfolio
+
+
+Install dependencies:
+
 npm install
 
-# pnpm
-pnpm install
 
-# yarn
-yarn install
+Run development server:
 
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
 npm run dev
 
-# pnpm
-pnpm dev
 
-# yarn
-yarn dev
+Build for production:
 
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
 npm run build
 
-# pnpm
-pnpm build
 
-# yarn
-yarn build
+Preview production:
 
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
 npm run preview
 
-# pnpm
-pnpm preview
+🎨 Styling
 
-# yarn
-yarn preview
+Styling is powered by TailwindCSS, giving you:
 
-# bun
-bun run preview
-```
+Lightning-fast development
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Clean responsive design
+
+Reusable utility classes
+
+Support for dark/light themes
+
+You can customize colors, font families, and themes inside:
+
+tailwind.config.js
+
+🌟 Features
+
+Fully responsive
+
+Smooth animations
+
+Clean section-based layout
+
+SEO-optimized with useSeoMeta()
+
+Modern design with Tailwind utilities
+
+Fast-loading Nuxt3 engine
+
+Easy to extend
+
+🔧 Deployment (Netlify)
+
+Push your project to GitHub
+
+Go to Netlify → New Site from Git
+
+Connect your GitHub repo
+
+Build command:
+
+npm run build
+
+
+Publish directory:
+
+./.output/public
+
+
+Hit Deploy 🚀
+
+📬 Contact
+
+If you want to reach me or collaborate, just connect through the contact form or message me directly.
+
+📄 License
+
+This project is open-source and free to use.
