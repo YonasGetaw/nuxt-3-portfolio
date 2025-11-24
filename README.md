@@ -1,97 +1,38 @@
-🌐 Modern Portfolio — Nuxt 3 + TailwindCSS
+# 🌐 Modern Portfolio — Nuxt 3 + TailwindCSS
 
-Welcome to my personal Modern Portfolio built with Nuxt 3 and TailwindCSS — a high-performance, fully responsive, and aesthetically clean developer portfolio that showcases my skills, projects, and professional identity.
+Welcome to my personal **Modern Portfolio** built with **Nuxt 3** and **TailwindCSS** — a high-performance, fully responsive, and visually clean developer portfolio that showcases my skills, projects, and professional identity.
 
-🚀 Tech Stack
+---
 
-Nuxt 3 — Vue.js framework for hybrid, blazing-fast apps
+## 🚀 Tech Stack
 
-TailwindCSS — Utility-first CSS framework for modern UI
+- **Nuxt 3** – Vue.js framework for hybrid, fast web apps  
+- **TailwindCSS** – Utility-first modern styling  
+- **Vue Components** – Modular & scalable UI  
+- **Vite** – Super-fast frontend bundler  
+- **Node.js** – Development runtime  
+
+---
 
 
-🛠️ Setup & Installation
+---
 
-Clone the repo:
+## 🛠️ Setup & Installation
 
+### 1️⃣ Clone the repository
+
+```bash
 git clone https://github.com/YOUR-USERNAME/portfolio.git
 cd portfolio
-
-
-Install dependencies:
-
+2️⃣ Install packages
 npm install
 
-
-Run development server:
-
+3️⃣ Run development server
 npm run dev
 
-
-Build for production:
-
+4️⃣ Build for production
 npm run build
 
-
-Preview production:
-
+5️⃣ Preview production build
 npm run preview
 
-🎨 Styling
-
-Styling is powered by TailwindCSS, giving you:
-
-Lightning-fast development
-
-Clean responsive design
-
-Reusable utility classes
-
-Support for dark/light themes
-
-You can customize colors, font families, and themes inside:
-
-tailwind.config.js
-
-🌟 Features
-
-Fully responsive
-
-Smooth animations
-
-Clean section-based layout
-
-SEO-optimized with useSeoMeta()
-
-Modern design with Tailwind utilities
-
-Fast-loading Nuxt3 engine
-
-Easy to extend
-
-🔧 Deployment (Netlify)
-
-Push your project to GitHub
-
-Go to Netlify → New Site from Git
-
-Connect your GitHub repo
-
-Build command:
-
-npm run build
-
-
-Publish directory:
-
-./.output/public
-
-
-Hit Deploy 🚀
-
-📬 Contact
-
-If you want to reach me or collaborate, just connect through the contact form or message me directly.
-
-📄 License
-
-This project is open-source and free to use.
